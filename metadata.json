@@ -1,0 +1,5 @@
+{
+  "name": "HeartGrid AI Album Arranger",
+  "description": "Upload 15 images to create a custom aesthetic heart-shaped collage. Use Gemini AI to automatically arrange them by color compatibility.",
+  "requestFramePermissions": []
+}
